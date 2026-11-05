@@ -68,18 +68,23 @@ namespace Biconomy.Net.Clients.SpotApi
         protected override Task<HttpResult<DateTime>> GetServerTimestampAsync()
             => Task.FromResult(new HttpResult<DateTime>(BiconomyExchange.ExchangeName, DateTime.UtcNow, null));
 
-        /// <inheritdoc />
-        public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)
-            => BiconomyExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverDate);
-
+        /// <summary>Sends a request and requires a payload in a successful response envelope.</summary>
         internal async Task<HttpResult<T>> SendBiconomyAsync<T>(RequestDefinition definition, Parameters? parameters, CancellationToken cancellationToken, int? weight = null) where T : class
         {
             var result = await base.SendAsync<BiconomyResponse<T>>(definition, parameters, cancellationToken, null, weight).ConfigureAwait(false);
             if (!result.Success)
                 return HttpResult.Fail<T>(result);
 
+            // A success code without data must not reach callers as a successful null result.
+            if (result.Data.Data == null)
+                return HttpResult.Fail<T>(result, new DeserializeError("Successful Biconomy response contained no data"));
+
             return HttpResult.Ok(result, result.Data.Data);
         }
+
+        /// <inheritdoc />
+        public override string FormatSymbol(string baseAsset, string quoteAsset, TradingMode tradingMode, DateTime? deliverDate = null)
+            => BiconomyExchange.FormatSymbol(baseAsset, quoteAsset, tradingMode, deliverDate);
         #endregion
     }
 }
