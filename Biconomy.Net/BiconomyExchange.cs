@@ -13,7 +13,7 @@ namespace Biconomy.Net
 {
     /// <summary>
     /// Biconomy exchange information and configuration.
-    /// Official docs: <see href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md" />.
+    /// Official docs: <see href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md" />.
     /// </summary>
     public static class BiconomyExchange
     {
@@ -36,7 +36,7 @@ namespace Biconomy.Net
             "Biconomy",
             string.Empty,
             "https://www.biconomy.com/",
-            ["https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md"],
+            ["https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md"],
             PlatformType.CryptoCurrencyExchange,
             CentralizationType.Centralized,
             BiconomyEnvironment.All);
@@ -59,7 +59,7 @@ namespace Biconomy.Net
         /// <summary>
         /// Urls to the API documentation.
         /// </summary>
-        public static string[] ApiDocsUrl { get; } = ["https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md"];
+        public static string[] ApiDocsUrl { get; } = ["https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md"];
 
         /// <summary>
         /// Type of exchange.

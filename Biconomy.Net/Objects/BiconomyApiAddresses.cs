@@ -22,7 +22,9 @@ namespace Biconomy.Net.Objects
         public static BiconomyApiAddresses Default { get; } = new()
         {
             RestClientAddress = "https://api.biconomy.com",
-            SocketClientAddress = "wss://bei.biconomy.com/ws"
+            // The public web client at https://www.biconomy.com/exchange/BTC_USDT uses this host.
+            // Anonymous trade/state subscriptions were verified on 2026-11-11; the documented bei host returns 502.
+            SocketClientAddress = "wss://openapi.biconomy.com/ws"
         };
         #endregion
     }

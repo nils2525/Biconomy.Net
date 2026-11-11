@@ -10,7 +10,7 @@ namespace Biconomy.Net.Interfaces.Clients.SpotApi
     {
         /// <summary>
         /// Get server time.
-        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md#server-time" /></para>
+        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md#server-time" /></para>
         /// </summary>
         /// <param name="ct">Cancellation token.</param>
         /// <returns>Server time.</returns>
@@ -18,7 +18,7 @@ namespace Biconomy.Net.Interfaces.Clients.SpotApi
 
         /// <summary>
         /// Get exchange symbols.
-        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md#get-symbols" /></para>
+        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md#get-symbols" /></para>
         /// </summary>
         /// <param name="ct">Cancellation token.</param>
         /// <returns>Exchange symbols.</returns>
@@ -26,7 +26,7 @@ namespace Biconomy.Net.Interfaces.Clients.SpotApi
 
         /// <summary>
         /// Get all 24h tickers.
-        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md#get-tickers" /></para>
+        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md#get-tickers" /></para>
         /// </summary>
         /// <param name="ct">Cancellation token.</param>
         /// <returns>Exchange tickers.</returns>
@@ -34,7 +34,7 @@ namespace Biconomy.Net.Interfaces.Clients.SpotApi
 
         /// <summary>
         /// Get order book depth.
-        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md#get-depth-information" /></para>
+        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md#get-depth-information" /></para>
         /// </summary>
         /// <param name="symbol">Symbol in <c>BASE_QUOTE</c> format.</param>
         /// <param name="limit">Optional depth limit.</param>

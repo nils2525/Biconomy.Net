@@ -11,7 +11,7 @@ namespace Biconomy.Net.Interfaces.Clients.SpotApi
     {
         /// <summary>
         /// Subscribe to 24h state updates.
-        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md#24hour-market-state-stream" /></para>
+        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md#24hour-market-state-stream" /></para>
         /// </summary>
         /// <param name="symbols">Symbols in <c>BASE_QUOTE</c> format.</param>
         /// <param name="onMessage">Update handler.</param>
@@ -21,7 +21,7 @@ namespace Biconomy.Net.Interfaces.Clients.SpotApi
 
         /// <summary>
         /// Subscribe to trade updates.
-        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README_v3.md#deal-stream" /></para>
+        /// <para><a href="https://github.com/BiconomyOfficial/APIDocs/blob/master/README.md#deal-stream" /></para>
         /// </summary>
         /// <param name="symbols">Symbols in <c>BASE_QUOTE</c> format.</param>
         /// <param name="onMessage">Update handler.</param>
